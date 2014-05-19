@@ -14,14 +14,14 @@
     ParameterName  = UPALHA | "_"
     ParameterDesc  = ALPHA | DIGIT | SP | PUNCTUATION
 
-# Bool Syntax
+## Bool Syntax
     BoolLine       = ParameterName ":bool:" ParameterDesc
 
-# String Syntax
+## String Syntax
     StringLine     = ParameterName ":string:" StringDefault ":" ParameterDesc
     StringDefault  = ALPHA | DIGIT | SP | PUNCTUATION
 
-# List Syntax
+## List Syntax
     ListLine       = ParameterName ":list:" ListDefault ":" ListValues ":" ParameterDesc
     ListValues     = ListValue [ "," ListValues ]
     ListValue      = ALPHA | DIGIT | "_" | "-"
