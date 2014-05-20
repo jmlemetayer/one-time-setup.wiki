@@ -1,9 +1,8 @@
-# Module
-## Description
+# Description
 
 todo
 
-## Mandatory files
+# Mandatory files
 
 todo
 
