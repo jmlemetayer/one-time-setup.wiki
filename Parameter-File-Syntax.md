@@ -12,18 +12,18 @@
     ParameterLines = ParameterLine LF [ ParameterLines ]
     ParameterLine  = ( BoolLine | StringLine | ListLine )
     ParameterName  = UPALHA | "_"
-    ParemeterDest  = "all" | "server" | "desktop"
+    ParemeterType  = "all" | "server" | "desktop"
     ParameterDesc  = ALPHA | DIGIT | SP | PUNCTUATION
 
 ## Bool Syntax
-    BoolLine       = ParameterName ":" ParemeterDest ":bool:" ParameterDesc
+    BoolLine       = ParameterName ":" ParemeterType ":bool:" ParameterDesc
 
 ## String Syntax
-    StringLine     = ParameterName ":" ParemeterDest ":string:" StringDefault ":" ParameterDesc
+    StringLine     = ParameterName ":" ParemeterType ":string:" StringDefault ":" ParameterDesc
     StringDefault  = ALPHA | DIGIT | SP | PUNCTUATION
 
 ## List Syntax
-    ListLine       = ParameterName ":" ParemeterDest ":list:" ListDefault ":" ListValues ":" ParameterDesc
+    ListLine       = ParameterName ":" ParemeterType ":list:" ListDefault ":" ListValues ":" ParameterDesc
     ListValues     = ListValue [ "," ListValues ]
     ListValue      = ALPHA | DIGIT | "_" | "-"
     ListDefault    = ListValue
