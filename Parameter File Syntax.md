@@ -16,7 +16,8 @@
     ParameterDesc  = ALPHA | DIGIT | SP | PUNCTUATION
 
 ## Bool Syntax
-    BoolLine       = ParameterName ":" ParemeterType ":bool:" ParameterDesc
+    BoolLine       = ParameterName ":" ParemeterType ":bool:" BoolDefault ":" ParameterDesc
+    BoolDefault    = "y" | "n"
 
 ## String Syntax
     StringLine     = ParameterName ":" ParemeterType ":string:" StringDefault ":" ParameterDesc
